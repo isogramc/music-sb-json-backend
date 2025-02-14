@@ -17,22 +17,6 @@
       "userId": 2
     },
     {
-      "id": 3,
-      "title": "Hard days night",
-      "description": "hello world",
-      "image": "https://hdqwalls.com/wallpapers/sunset-beach-cp.jpg",
-      "genre": "british pop music",
-      "userId": 3
-    },
-    {
-      "id": 4,
-      "title": "truth or dare",
-      "description": "something else",
-      "image": "https://i0.wp.com/picjumbo.com/wp-content/uploads/beautiful-nature-mountain-scenery-with-flowers-free-photo.jpg?w=2210&quality=70",
-      "genre": "pop",
-      "userId": 3
-    },
-    {
       "id": 5,
       "title": "The roof is on fire",
       "description": "exploring",
@@ -40,43 +24,52 @@
       "duration": 0,
       "genre": "rock",
       "userId": 2
+    },
+    {
+      "title": "test",
+      "description": "test",
+      "image": "https://i0.wp.com/picjumbo.com/wp-content/uploads/beautiful-nature-mountain-scenery-with-flowers-free-photo.jpg?w=2210&quality=70",
+      "duration": 0,
+      "genre": "folk",
+      "userId": 3,
+      "id": 6
     }
   ],
   "tracks": [
     {
-      "id": 1,
-      "instructions": "practice scale",
-      "keyboardPos": 3,
-      "duration": 3.5,
+      "instructions": "test",
       "notes": [
         "C3",
-        "E3",
-        "G3",
         "C4",
+        "B3",
+        "A3",
         "G3",
+        "F3",
         "E3",
+        "D3",
         "C3"
-      ], 
+      ],
+      "songId": "6",
       "notesPositions": [
         10,
-        12,
-        14,
         17,
+        16,
+        15,
         14,
+        13,
         12,
+        11,
         10
       ],
+      "duration": 4.5,
+      "challengeGame": null,
       "isChallenge": false,
-      "challengeGame": "",
       "solutionCg": [],
-      "solved": null,
-      "songId": 3
+      "solved": false,
+      "id": 1
     },
     {
-      "id": 2,
       "instructions": "challenge",
-      "keyboardPos": 3,
-      "duration": 4,
       "notes": [
         "C3",
         "D3",
@@ -87,6 +80,7 @@
         "B3",
         "C4"
       ],
+      "songId": "6",
       "notesPositions": [
         10,
         11,
@@ -97,9 +91,9 @@
         16,
         17
       ],
+      "duration": 4,
+      "challengeGame": "14/02/2025",
       "isChallenge": true,
-      "challengeGame": "13/02/2025",
-      "solved": true,
       "solutionCg": [
         "C3",
         "D3",
@@ -110,7 +104,8 @@
         "B3",
         "C4"
       ],
-      "songId": 4
+      "solved": true,
+      "id": 2
     }
   ],
   "challenges": [
@@ -198,6 +193,13 @@
       "image": "https://robohash.org/lex%40tester.com.png?size=200x200",
       "password": "7465737431323331393934696c6f766563686f636f6c617465",
       "id": 3
+    },
+    {
+      "email": "test@test.com",
+      "fullName": "test tester",
+      "image": "https://robohash.org/test%40test.com.png?size=200x200",
+      "password": "746573747465737431393934696c6f766563686f636f6c617465",
+      "id": 4
     }
   ]
 }
