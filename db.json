@@ -33,6 +33,39 @@
       "genre": "folk",
       "userId": 3,
       "id": 6
+    },
+    {
+      "title": "new song",
+      "description": "peaceful ambient song",
+      "image": "https://i0.wp.com/picjumbo.com/wp-content/uploads/beautiful-nature-mountain-scenery-with-flowers-free-photo.jpg?w=2210&quality=70",
+      "duration": 0,
+      "genre": "folk",
+      "userId": 5,
+      "id": 7
+    },
+    {
+      "title": "Twinkle Twinkle Little Star",
+      "description": "A first melody for the right hand",
+      "genre": "nursery rhyme",
+      "image": "",
+      "userId": 9,
+      "id": 8
+    },
+    {
+      "title": "Ode to Joy",
+      "description": "Beethoven's famous theme, five-finger position",
+      "genre": "classical",
+      "image": "",
+      "userId": 9,
+      "id": 9
+    },
+    {
+      "title": "Scale practice",
+      "description": "Warm-ups to play before the daily challenge",
+      "genre": "exercise",
+      "image": "",
+      "userId": 9,
+      "id": 10
     }
   ],
   "tracks": [
@@ -106,6 +139,295 @@
       ],
       "solved": true,
       "id": 2
+    },
+    {
+      "instructions": "favourite things",
+      "notes": [
+        "E3",
+        "F3",
+        "G3",
+        "A3",
+        "B3",
+        "C4",
+        "D4",
+        "E4",
+        "D4",
+        "G#3"
+      ],
+      "songId": "7",
+      "notesPositions": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        18,
+        3
+      ],
+      "duration": 5,
+      "challengeGame": null,
+      "isChallenge": false,
+      "solutionCg": [],
+      "solved": false,
+      "id": 3
+    },
+    {
+      "instructions": "e.g. left-hand or daily challenge",
+      "notes": [
+        "C3",
+        "D3",
+        "E3",
+        "F3",
+        "G3",
+        "A3",
+        "B3",
+        "C4"
+      ],
+      "songId": "7",
+      "notesPositions": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "duration": 4,
+      "challengeGame": "17/02/2025",
+      "isChallenge": true,
+      "solutionCg": [
+        "C3",
+        "D3",
+        "E3",
+        "F3",
+        "G3",
+        "A3",
+        "B3",
+        "C4"
+      ],
+      "solved": true,
+      "id": 4
+    },
+    {
+      "instructions": "right hand, start with your thumb on C",
+      "notes": [
+        "C4",
+        "C4",
+        "G4",
+        "G4",
+        "A4",
+        "A4",
+        "G4",
+        "F4",
+        "F4",
+        "E4",
+        "E4",
+        "D4",
+        "D4",
+        "C4"
+      ],
+      "times": [
+        0,
+        0.5,
+        1,
+        1.5,
+        2,
+        2.5,
+        3,
+        4,
+        4.5,
+        5,
+        5.5,
+        6,
+        6.5,
+        7
+      ],
+      "duration": 7.5,
+      "songId": 8,
+      "isChallenge": false,
+      "challengeGame": null,
+      "solutionCg": [],
+      "solved": false,
+      "id": 5
+    },
+    {
+      "instructions": "right hand, thumb on C",
+      "notes": [
+        "E4",
+        "E4",
+        "F4",
+        "G4",
+        "G4",
+        "F4",
+        "E4",
+        "D4",
+        "C4",
+        "C4",
+        "D4",
+        "E4",
+        "E4",
+        "D4",
+        "D4"
+      ],
+      "times": [
+        0,
+        0.5,
+        1,
+        1.5,
+        2,
+        2.5,
+        3,
+        3.5,
+        4,
+        4.5,
+        5,
+        5.5,
+        6,
+        6.75,
+        7
+      ],
+      "duration": 7.5,
+      "songId": 9,
+      "isChallenge": false,
+      "challengeGame": null,
+      "solutionCg": [],
+      "solved": false,
+      "id": 6
+    },
+    {
+      "instructions": "C major scale up and down, right hand",
+      "notes": [
+        "C3",
+        "D3",
+        "E3",
+        "F3",
+        "G3",
+        "A3",
+        "B3",
+        "C4",
+        "B3",
+        "A3",
+        "G3",
+        "F3",
+        "E3",
+        "D3",
+        "C3"
+      ],
+      "times": [
+        0,
+        0.5,
+        1,
+        1.5,
+        2,
+        2.5,
+        3,
+        3.5,
+        4,
+        4.5,
+        5,
+        5.5,
+        6,
+        6.5,
+        7
+      ],
+      "duration": 7.5,
+      "songId": 10,
+      "isChallenge": false,
+      "challengeGame": null,
+      "solutionCg": [],
+      "solved": false,
+      "id": 7
+    },
+    {
+      "instructions": "C major arpeggio, slowly",
+      "notes": [
+        "C3",
+        "E3",
+        "G3",
+        "C4",
+        "G3",
+        "E3",
+        "C3"
+      ],
+      "times": [
+        0,
+        0.75,
+        1.5,
+        2.25,
+        3,
+        3.75,
+        4.5
+      ],
+      "duration": 5,
+      "songId": 10,
+      "isChallenge": false,
+      "challengeGame": null,
+      "solutionCg": [],
+      "solved": false,
+      "id": 8
+    },
+    {
+      "songId": 8,
+      "instructions": "test track 1",
+      "notes": [
+        "C4",
+        "C4",
+        "G4",
+        "G4",
+        "A4",
+        "A4",
+        "G4",
+        "F4",
+        "F4",
+        "E4",
+        "E4",
+        "D4",
+        "D4",
+        "C4"
+      ],
+      "times": [
+        0,
+        0.9,
+        2.766,
+        3.566,
+        4.666,
+        5.333,
+        6.299,
+        7.75,
+        8.45,
+        9.216,
+        9.917,
+        10.716,
+        11.417,
+        12.666
+      ],
+      "notesPositions": [
+        17,
+        17,
+        21,
+        21,
+        22,
+        22,
+        21,
+        20,
+        20,
+        19,
+        19,
+        18,
+        18,
+        17
+      ],
+      "duration": 13.166,
+      "isChallenge": false,
+      "challengeGame": null,
+      "solutionCg": [],
+      "solved": false,
+      "id": 9
     }
   ],
   "challenges": [
@@ -148,6 +470,7 @@
   ],
   "videos": [
     {
+      "id": 1,
       "url": "https://www.youtube.com/watch?v=NUVQIwO1SEI",
       "tags": [
         "piano",
@@ -156,20 +479,31 @@
       "level": "beginner0"
     },
     {
+      "id": 1,
+      "url": "https://www.youtube.com/watch?v=NUVQIwO1SEI",
+      "tags": [
+        "piano",
+        "melody"
+      ],
+      "level": "beginner1"
+    },
+    {
+      "id": 2,
       "url": "https://www.youtube.com/watch?v=3BULT0-joT0",
       "tags": [
         "piano",
         "reading"
       ],
-      "level": "beginner0"
+      "level": "beginner"
     },
     {
+      "id": 3,
       "url": "https://youtu.be/QBH6IpRkVDs?si=f5x1fH0pzsnqUH7a",
       "tags": [
         "piano",
         "keyboard"
       ],
-      "level": "beginner0"
+      "level": "beginner2"
     }
   ],
   "users": [
@@ -184,22 +518,57 @@
       "id": 2,
       "image": "",
       "email": "trix@trix.com",
-      "password": "test",
+      "password": "$2a$10$2XzBwO/7K3iBpj7S6MVmD.zmSryQpNGfxFv6GxBIWdlW5xQc/zHma",
       "fullName": "Trix Mostert"
     },
     {
       "email": "lex@tester.com",
       "fullName": "lexi child",
       "image": "https://robohash.org/lex%40tester.com.png?size=200x200",
-      "password": "7465737431323331393934696c6f766563686f636f6c617465",
+      "password": "$2a$10$lVtSFYbZVgfcDKt5L1pNf.kvtIbwSrWgHRPybonXF9HGm2PSFM3F2",
       "id": 3
     },
     {
       "email": "test@test.com",
       "fullName": "test tester",
       "image": "https://robohash.org/test%40test.com.png?size=200x200",
-      "password": "746573747465737431393934696c6f766563686f636f6c617465",
+      "password": "$2a$10$NAfJxsWrOn5emUe2LKqVmuU2PMff21bogfa72h/lStfwDuEg4LUdm",
       "id": 4
+    },
+    {
+      "email": "mic@mic.com",
+      "fullName": "mic mic",
+      "image": "https://robohash.org/mic%40mic.com.png?size=200x200",
+      "password": "$2a$10$1kM2KLwHcVLG9CYOwkgxvu.EbXsErDZlDUk6FI9vYETDeDiaZ7HdW",
+      "id": 5
+    },
+    {
+      "email": "test@mic.com",
+      "fullName": "mic micmic",
+      "image": "https://robohash.org/test%40mic.com.png?size=200x200",
+      "password": "$2a$10$lc.S2Rns.1IYu1IM67KKPeMjGf70RL6XdoGYSvqJW7uMIlUwYjF4W",
+      "id": 6
+    },
+    {
+      "email": "test@trix.com",
+      "fullName": "test",
+      "image": "https://robohash.org/test%40trix.com.png?size=200x200",
+      "password": "$2a$10$1gg/nt92MysDOj/v5kHf2e0BknUKEfK4OFxNscUpA1OtHVHEprYLK",
+      "id": 7
+    },
+    {
+      "email": "test@tix.com",
+      "fullName": "trix",
+      "image": "https://robohash.org/test%40tix.com.png?size=200x200",
+      "password": "$2a$10$hlBh7sPlgI692dj7CkmX8OtSTucRlc9lzo53ISgvtk6qfWCfsFXdS",
+      "id": 8
+    },
+    {
+      "email": "tess@training.com",
+      "fullName": "Tess Lively",
+      "image": "https://robohash.org/tess%40training.com.png?size=200x200",
+      "password": "$2a$10$wVq7Cd8i8RXWHlyaiD5TvuVyof1Iib4ZHY96aQ1fVYfEac7gf4Gdm",
+      "id": 9
     }
   ]
 }

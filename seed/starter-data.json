@@ -1,0 +1,49 @@
+{
+  "_comment": "Every new account gets a copy of these songs and tracks. Edit freely. times = seconds from the first note; leave image empty to use the app's default picture.",
+  "songs": [
+    {
+      "title": "Twinkle Twinkle Little Star",
+      "description": "A first melody for the right hand",
+      "genre": "nursery rhyme",
+      "image": "",
+      "tracks": [
+        {
+          "instructions": "right hand, start with your thumb on C",
+          "notes": ["C4", "C4", "G4", "G4", "A4", "A4", "G4", "F4", "F4", "E4", "E4", "D4", "D4", "C4"],
+          "times": [0, 0.5, 1, 1.5, 2, 2.5, 3, 4, 4.5, 5, 5.5, 6, 6.5, 7]
+        }
+      ]
+    },
+    {
+      "title": "Ode to Joy",
+      "description": "Beethoven's famous theme, five-finger position",
+      "genre": "classical",
+      "image": "",
+      "tracks": [
+        {
+          "instructions": "right hand, thumb on C",
+          "notes": ["E4", "E4", "F4", "G4", "G4", "F4", "E4", "D4", "C4", "C4", "D4", "E4", "E4", "D4", "D4"],
+          "times": [0, 0.5, 1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5, 5.5, 6, 6.75, 7]
+        }
+      ]
+    },
+    {
+      "title": "Scale practice",
+      "description": "Warm-ups to play before the daily challenge",
+      "genre": "exercise",
+      "image": "",
+      "tracks": [
+        {
+          "instructions": "C major scale up and down, right hand",
+          "notes": ["C3", "D3", "E3", "F3", "G3", "A3", "B3", "C4", "B3", "A3", "G3", "F3", "E3", "D3", "C3"],
+          "times": [0, 0.5, 1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5, 5.5, 6, 6.5, 7]
+        },
+        {
+          "instructions": "C major arpeggio, slowly",
+          "notes": ["C3", "E3", "G3", "C4", "G3", "E3", "C3"],
+          "times": [0, 0.75, 1.5, 2.25, 3, 3.75, 4.5]
+        }
+      ]
+    }
+  ]
+}
